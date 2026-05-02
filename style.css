@@ -1,0 +1,3 @@
+table { margin-top: 20px; width: 300px; border-collapse: collapse; }
+th, td { padding: 10px; text-align: left; }
+.edit-input { width: 50px; } /* Para maliit lang yung input box sa loob ng table */
